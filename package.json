@@ -1,0 +1,42 @@
+{
+  "name": "open-mui-x",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Independent MIT-licensed extensions for community React components",
+  "license": "MIT",
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/orvessaccd/open-mui-x.git"
+  },
+  "packageManager": "pnpm@12.29.0",
+  "engines": {
+    "node": ">=22.24.0"
+  },
+  "scripts": {
+    "build": "pnpm --filter @orvessaccd/x-data-grid-pro build",
+    "typecheck": "tsc --project tsconfig.json --noEmit",
+    "dev": "vite --host 127.0.0.1",
+    "build:demo": "vite build",
+    "test": "playwright test",
+    "check": "node scripts/check-dependencies.mjs"
+  },
+  "dependencies": {
+    "@emotion/react": "11.14.0",
+    "@emotion/styled": "11.14.1",
+    "@mui/material": "9.6.0",
+    "@mui/system": "9.6.0",
+    "@mui/x-data-grid": "9.20.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "@orvessaccd/x-data-grid-pro": "workspace:*"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.66.0",
+    "@types/node": "22.20.8",
+    "@types/react": "19.3.3",
+    "@types/react-dom": "19.3.0",
+    "typescript": "7.0.2",
+    "vite": "8.4.5"
+  }
+}

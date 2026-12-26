@@ -1,0 +1,64 @@
+{
+  "name": "@orvessaccd/x-data-grid-pro",
+  "version": "0.0.1-alpha.0",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "description": "Multi-column sorting and filtering for the community data grid.",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/orvessaccd/open-mui-x.git",
+    "directory": "packages/data-grid-pro"
+  },
+  "files": [
+    "dist",
+    "LICENSE",
+    "README.md",
+    "NOTICE.md"
+  ],
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./DataGridPro": {
+      "types": "./dist/DataGridPro.d.ts",
+      "import": "./dist/DataGridPro.js"
+    },
+    "./internals": {
+      "types": "./dist/internals.d.ts",
+      "import": "./dist/internals.js"
+    },
+    "./material": {
+      "types": "./dist/material.d.ts",
+      "import": "./dist/material.js"
+    },
+    "./locales": {
+      "types": "./dist/locales.d.ts",
+      "import": "./dist/locales.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "scripts": {
+    "build": "tsc --project tsconfig.json"
+  },
+  "peerDependencies": {
+    "@mui/material": "9.6.0",
+    "@mui/system": "9.6.0",
+    "@mui/x-data-grid": "9.20.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@emotion/react": "11.14.0",
+    "@emotion/styled": "11.14.1",
+    "@mui/material": "9.6.0",
+    "@mui/system": "9.6.0",
+    "@mui/x-data-grid": "9.20.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "@types/react": "19.3.3",
+    "@types/react-dom": "19.3.0",
+    "typescript": "7.0.2"
+  }
+}
